@@ -53,3 +53,5 @@ Consideraciones de seguridad:
 El valor TTL no es un método definitivo; algunos sistemas modifican su TTL en routers o firewalls.
 
 No realizar múltiples ejecuciones en redes que aplican limitación ICMP.
+<img width="687" height="208" alt="image" src="https://github.com/user-attachments/assets/0b92316e-3012-4019-b578-4d85bf52997d" />
+
