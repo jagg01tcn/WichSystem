@@ -48,12 +48,6 @@ chmod +x detectar_sistema_ttl.sh
 
 Revisión de salida estándar.
 
-Código de salida esperado:
-
-0 si la detección fue correcta.
-
-1 si el host no responde o no se puede extraer el TTL.
-
 Consideraciones de seguridad:
 
 El valor TTL no es un método definitivo; algunos sistemas modifican su TTL en routers o firewalls.
