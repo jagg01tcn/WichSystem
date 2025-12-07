@@ -1,5 +1,4 @@
 # WichSystem
-detectar_sistema_ttl.sh
 
 Propósito: Identificar si un host remoto utiliza Linux o Windows estimando el sistema operativo a partir de su valor TTL.
 
