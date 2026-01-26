@@ -15,7 +15,7 @@ Verificar comportamiento de TTL en hosts internos.
 
 ## Entradas:
 
-## $1: dirección IP o dominio.
+ $1: dirección IP o dominio.
 
 ## Salidas:
 
@@ -28,23 +28,23 @@ Efectos en el sistema: Ninguno. Solo envía un ping de un paquete.
 
 Permisos necesarios: Usuario normal.
 
-Dependencias:
+## Dependencias:
 
-bash
+`bash`
 
-ping
+`ping`
 
-grep
+`grep`
 
-awk
+`awk`
 
-timeout
+`timeout`
 
-tr
+`tr`
 
 ## Pasos básicos de ejecución:
 
-chmod +x detectar_sistema_ttl.sh
+`chmod` +x detectar_sistema_ttl.sh
 
 ./detectar_sistema_ttl.sh <IP_o_URL>
 
