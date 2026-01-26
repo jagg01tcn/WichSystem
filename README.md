@@ -19,8 +19,9 @@ $1: dirección IP o dominio.
 Salidas:
 
 Mensaje único con la IP, el valor TTL y la clasificación del sistema.
+<img width="687" height="208" alt="image" src="https://github.com/user-attachments/assets/0b92316e-3012-4019-b578-4d85bf52997d" />
 
-Código de salida 1 si el host no responde.
+
 
 Efectos en el sistema: Ninguno. Solo envía un ping de un paquete.
 
@@ -46,14 +47,11 @@ chmod +x detectar_sistema_ttl.sh
 
 ./detectar_sistema_ttl.sh <IP_o_URL>
 
-Revisión de salida estándar.
 
 Consideraciones de seguridad:
 
 El valor TTL no es un método definitivo; algunos sistemas modifican su TTL en routers o firewalls.
 
-No realizar múltiples ejecuciones en redes que aplican limitación ICMP
 .<img width="1301" height="663" alt="image" src="https://github.com/user-attachments/assets/7212466b-4178-4f49-b05e-fad0de3994b3" />
 
-<img width="687" height="208" alt="image" src="https://github.com/user-attachments/assets/0b92316e-3012-4019-b578-4d85bf52997d" />
 
