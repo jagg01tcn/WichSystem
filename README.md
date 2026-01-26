@@ -26,8 +26,6 @@ Mensaje único con la IP, el valor TTL y la clasificación del sistema.
 
 Efectos en el sistema: Ninguno. Solo envía un ping de un paquete.
 
-Permisos necesarios: Usuario normal.
-
 ## Dependencias:
 
 `bash`
