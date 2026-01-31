@@ -12,7 +12,8 @@ Reconocimiento previo en evaluaciones de seguridad.
 Comprobaciones rápidas antes de un escaneo más profundo.
 
 Verificar comportamiento de TTL en hosts internos.
-Es ideal para guardarlo en Path del sistema y usarlo como cualquier otro programa sin necesidad de introducir la ruta
+
+Es ideal para guardarlo en Path del sistema y usarlo como cualquier otro programa sin necesidad de introducir la ruta.
 
 ## Entradas:
 
